@@ -8,7 +8,7 @@ PULL REQUEST RULES
 5. Wait for reply with at least 2 green ticks on the mentioned message (one from TL and one from the team)
 6. Look at issues in PR comments
 7. Fix them and ask questions in the thread of PR in slack channel
-8. Say that all fixed with tagging you on the same thread
+8. Say that all fixed with tagging people from step 3 on the same thread
 9. Repeat if necessary
 10. Merge
 11. The person who merged the PR reply to the thread or put a green tick on the main message in the thread.
